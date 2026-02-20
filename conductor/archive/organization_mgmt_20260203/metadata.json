@@ -1,0 +1,8 @@
+{
+  "track_id": "organization_mgmt_20260203",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-02-03T10:00:00Z",
+  "updated_at": "2026-02-03T10:00:00Z",
+  "description": "Refine and extend the multi-tenant organization management flow, including member invitations and role assignments."
+}

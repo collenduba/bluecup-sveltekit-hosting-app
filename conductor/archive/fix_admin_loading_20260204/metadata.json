@@ -1,0 +1,8 @@
+{
+  "track_id": "fix_admin_loading_20260204",
+  "type": "bug",
+  "status": "new",
+  "created_at": "2026-02-04T16:00:00Z",
+  "updated_at": "2026-02-04T16:00:00Z",
+  "description": "I noticed that in the admin dashboard the individual details of the orgs and user pages do not load and only shows the loading spinners"
+}

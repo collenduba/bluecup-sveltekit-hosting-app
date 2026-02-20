@@ -1,0 +1,838 @@
+
+> bluecup-sveltekit@0.0.1 build /app
+> vite build
+
+vite v7.3.1 building ssr environment for production...
+transforming...
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/api/+page.svelte:113:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+111:                         <form class="flex flex-col gap-4">
+112:                             <div class="flex flex-col gap-1.5">
+113:                                 <label class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-gray-400">Endpoint URL</label>
+                                                                                                                                                         ^
+114:                                 <input class="w-full bg-slate-50 dark:bg-[#121118] border border-slate-200 dark:border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary/50 placeholder-slate-400 dark:placeholder-gray-600" placeholder="https://api.yourdomain.com/webhooks" type="url"/>
+115:                             </div>
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/api/+page.svelte:117:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+115:                             </div>
+116:                             <div class="flex flex-col gap-1.5">
+117:                                 <label class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-gray-400">Events</label>
+                                                                                                                                                   ^
+118:                                 <div class="flex flex-col gap-2 max-h-40 overflow-y-auto pr-1 custom-scrollbar">
+119:                                     <label class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-[#1f1d2b] cursor-pointer border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-colors">
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/domains/+page.svelte:47:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+45:                 <div class="flex flex-col md:flex-row gap-6 md:items-end justify-between">
+46:                     <div class="flex-1 max-w-md">
+47:                         <label class="block text-slate-500 dark:text-gray-400 text-sm font-medium mb-2">Custom Domain</label>
+                                                                                                                                 ^
+48:                         <div class="relative group">
+49:                             <input class="w-full bg-white dark:bg-[#101915] border border-slate-200 dark:border-[#2f453a] rounded-lg py-3 px-4 text-slate-900 dark:text-white font-medium focus:ring-1 focus:ring-primary focus:border-primary disabled:opacity-75 disabled:cursor-not-allowed transition-all" disabled type="text" value="app.mycompany.com"/>
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/domains/+page.svelte:129:153 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+127:
+128:         <div class="mt-6 flex justify-center">
+129:             <a class="text-xs text-slate-500 dark:text-gray-500 hover:text-slate-800 dark:hover:text-gray-300 transition-colors flex items-center gap-1" href="#">
+                                                                                                                                                                      ^
+130:                 <span class="material-symbols-outlined text-[14px]">help</span>
+131:                 Trouble connecting? Read our guide
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:29:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+27:         <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+28:           <div class="flex flex-col gap-2">
+29:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+30:               >Workspace Name</label
+31:             >
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:39:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+37:           </div>
+38:           <div class="flex flex-col gap-2">
+39:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+40:               >Workspace URL</label
+41:             >
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:56:5 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+54:         </div>
+55:         <div class="flex flex-col gap-2">
+56:           <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+               ^
+57:             >Custom Domain</label
+58:           >
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:89:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+87:         <div class="flex flex-col items-start gap-8 md:flex-row">
+88:           <div class="flex flex-col gap-4">
+89:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+90:               >Organization Logo</label
+91:             >
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:122:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+120:             <div class="grid grid-cols-2 gap-4">
+121:               <div class="flex flex-col gap-2">
+122:                 <label class="text-xs font-bold text-slate-500 uppercase">Primary Color</label>
+                                                                                                    ^
+123:                 <div
+124:                   class="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 p-2 dark:border-slate-700 dark:bg-slate-800"
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:131:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+129:               </div>
+130:               <div class="flex flex-col gap-2">
+131:                 <label class="text-xs font-bold text-slate-500 uppercase">Accent Color</label>
+                                                                                                   ^
+132:                 <div
+133:                   class="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 p-2 dark:border-slate-700 dark:bg-slate-800"
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:86:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+84:                     <form class="space-y-5" onsubmit={(e) => e.preventDefault()}>
+85:                         <div class="space-y-2">
+86:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300 flex items-center gap-2">
+                                        ^
+87:                                 Identity Provider Entity ID
+88:                                 <span class="material-symbols-outlined text-xs text-slate-400" title="The unique identifier for your Identity Provider (e.g. Okta)">info</span>
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:93:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+91:                         </div>
+92:                         <div class="space-y-2">
+93:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300 flex items-center gap-2">
+                                        ^
+94:                                 Single Sign-On URL (SSO)
+95:                                 <span class="material-symbols-outlined text-xs text-slate-400">info</span>
+2:10:59 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:100:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+ 98:                         </div>
+ 99:                         <div class="space-y-2 pt-2">
+100:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300">X.509 Public Certificate</label>
+                                                                                                                                       ^
+101:                             <div class="border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center bg-slate-50/50 dark:bg-slate-950/50 hover:bg-slate-100 dark:hover:bg-slate-900/50 transition-colors cursor-pointer group">
+102:                                 <div class="bg-white dark:bg-slate-800 rounded-full p-3 mb-3 group-hover:bg-primary/10 dark:group-hover:bg-primary/20 transition-colors shadow-sm">
+2:10:59 PM [vite-plugin-svelte] src/routes/admin/+page.svelte:212:82 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+210:         <div class="p-4 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
+211:             <h3 class="font-bold text-sm">System Events</h3>
+212:             <a class="text-primary text-[10px] font-bold uppercase tracking-wide" href="#">View All</a>
+                                                                                               ^
+213:         </div>
+214:         <div class="p-4 space-y-4">
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:159:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+157:                 <!-- Title Field -->
+158:                 <div class="space-y-2">
+159:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Announcement Title</label>
+                                                                                                                         ^
+160:                     <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder-gray-500 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm" placeholder="e.g. Scheduled Maintenance" type="text"/>
+161:                 </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:164:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+162:                 <!-- Display Type -->
+163:                 <div class="space-y-2">
+164:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Display Type</label>
+                                                                                                                   ^
+165:                     <div class="grid grid-cols-3 gap-3">
+166:                         <label class="cursor-pointer relative">
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:191:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+189:                 <!-- Targeting -->
+190:                 <div class="space-y-2">
+191:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Target Audience</label>
+                                                                                                                      ^
+192:                     <div class="relative">
+193:                         <select class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm appearance-none cursor-pointer">
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:206:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+204:                 <div class="grid grid-cols-2 gap-4">
+205:                     <div class="space-y-2">
+206:                         <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Start Date</label>
+                                                                                                                     ^
+207:                         <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white/70 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm [color-scheme:light] dark:[color-scheme:dark]" type="date"/>
+208:                     </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:210:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+208:                     </div>
+209:                     <div class="space-y-2">
+210:                         <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">End Date</label>
+                                                                                                                   ^
+211:                         <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white/70 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm [color-scheme:light] dark:[color-scheme:dark]" type="date"/>
+212:                     </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:216:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+214:                 <!-- Body / Rich Text -->
+215:                 <div class="space-y-2 flex-1 flex flex-col">
+216:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Message Body</label>
+                                                                                                                   ^
+217:                     <div class="w-full bg-slate-50 dark:bg-[#283932] rounded-lg overflow-hidden flex flex-col h-48 border border-transparent focus-within:ring-1 focus-within:ring-primary">
+218:                         <!-- Fake Toolbar -->
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:57:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+55:                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+56:                         <div>
+57:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Start Date & Time</label>
+                                                                                                                                          ^
+58:                             <div class="flex items-center bg-slate-50 dark:bg-[#2b2520] rounded-lg border border-slate-200 dark:border-[#393028] px-3 py-2">
+59:                                 <span class="material-symbols-outlined text-slate-400 dark:text-[#b9ab9d] mr-2">event</span>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:64:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+62:                         </div>
+63:                         <div>
+64:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Expected Duration</label>
+                                                                                                                                          ^
+65:                             <div class="flex items-center bg-slate-50 dark:bg-[#2b2520] rounded-lg border border-slate-200 dark:border-[#393028] px-3 py-2">
+66:                                 <span class="material-symbols-outlined text-slate-400 dark:text-[#b9ab9d] mr-2">timer</span>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:133:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+131:                     <div class="space-y-6">
+132:                         <div>
+133:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Maintenance Message</label>
+                                                                                                                                             ^
+134:                             <div class="rounded-lg border border-slate-200 dark:border-[#393028] bg-slate-50 dark:bg-[#2b2520] overflow-hidden">
+135:                                 <div class="flex gap-4 p-2 border-b border-slate-200 dark:border-[#393028] bg-slate-100 dark:bg-[#393028]/30">
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:146:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+144:                         </div>
+145:                         <div>
+146:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-3">Target Scope</label>
+                                                                                                                                      ^
+147:                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+148:                                 <label class="flex items-center gap-3 p-3 rounded-lg border border-primary bg-primary/10 cursor-pointer">
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:18:110 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+16:     <div class="h-0.5 w-full bg-primary"></div>
+17:     </div>
+18:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary hover:bg-emerald-400" href="#">
+                                                                                                                          ^
+19:     <span class="material-symbols-outlined text-background-dark text-lg font-bold">check</span>
+20:     <span class="absolute -bottom-8 w-32 text-center text-xs font-semibold text-primary">Choose Method</span>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:28:118 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+26:     <div class="h-0.5 w-full bg-border-dark"></div>
+27:     </div>
+28:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary border-2 border-primary z-10" href="#">
+                                                                                                                                  ^
+29:     <span class="text-background-dark font-bold text-sm">2</span>
+30:     <span class="absolute -bottom-8 w-32 text-center text-xs font-bold text-white">Setup App</span>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:35:145 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+33:     <!-- Step 3: Upcoming -->
+34:     <li class="relative">
+35:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-surface-dark border-2 border-border-dark hover:border-slate-500" href="#">
+                                                                                                                                                             ^
+36:     <span class="text-slate-500 font-medium text-sm">3</span>
+37:     <span class="absolute -bottom-8 w-32 text-center text-xs font-medium text-slate-500">Recovery Codes</span>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:84:11 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+82:     <label class="text-white font-bold text-lg" for="verification-code">Enter verification code</label>
+83:     <div class="flex gap-3 sm:gap-4 max-w-md">
+84:     <input autofocus class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+                        ^
+85:     <input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+86:     <input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:75:28 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+73:                         <div class="flex items-center gap-3">
+74:                             <span class="text-sm font-medium text-slate-900 dark:text-white">Enabled</span>
+75:                             <button aria-checked="true" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-dark bg-primary" role="switch">
+                                         ^
+76:                                 <span class="translate-x-5 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+77:                             </button>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:87:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+85:                         <!-- Release Stage -->
+86:                         <div>
+87:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#9db9ad] mb-3 uppercase tracking-wider">Release Stage</label>
+                                                                                                                                                               ^
+88:                             <div class="bg-slate-100 dark:bg-surface-darker p-1 rounded-lg inline-flex w-full md:w-auto border border-slate-200 dark:border-surface-border">
+89:                                 <button class="flex-1 md:flex-none px-6 py-2 rounded-md text-sm font-medium text-slate-500 dark:text-[#9db9ad] hover:text-slate-900 dark:hover:text-white transition-colors">Alpha</button>
+2:11:00 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:97:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+ 95:                         <div>
+ 96:                             <div class="flex justify-between items-end mb-4">
+ 97:                                 <label class="block text-sm font-medium text-slate-500 dark:text-[#9db9ad] uppercase tracking-wider">Percentage Rollout</label>
+                                                                                                                                                                    ^
+ 98:                                 <span class="text-2xl font-bold text-primary font-mono">{aiRollout}%</span>
+ 99:                             </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:18:98 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+16:     <div class="hidden md:flex flex-1 justify-end gap-8">
+17:     <div class="flex items-center gap-6">
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+                                                                                                              ^
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:19:99 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+17:     <div class="flex items-center gap-6">
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+                                                                                                               ^
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+21:     </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:20:99 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+                                                                                                               ^
+21:     </div>
+22:     <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary hover:bg-[#0fdc63] transition-colors text-[#111814] text-sm font-bold leading-normal tracking-[0.015em]">
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:397:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+395:                     </div>
+396:     <div class="flex items-center gap-6">
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+                                                                                     ^
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:398:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+396:     <div class="flex items-center gap-6">
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+                                                                                     ^
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+400:     </div>
+2:11:00 PM [vite-plugin-svelte] src/routes/status/+page.svelte:399:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+                                                                                     ^
+400:     </div>
+401:     </div>
+2:11:00 PM [vite-plugin-svelte] src/lib/components/navigation/AdminSidebar.svelte:85:100 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+83:         </button>
+84:         <div class="flex flex-col gap-1">
+85:             <a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 text-sm" href="#">
+                                                                                                                ^
+86:                 <CircleHelp class="size-5" />
+87:                 <span>Support</span>
+2:11:11 PM [vite-plugin-svelte] src/lib/users/ui/TwoFactorAuth.svelte:188:7 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+186:           {/if}
+187:           <div class="w-full">
+188:              <label class="label text-sm">Or enter code manually</label>
+                                                                             ^
+189:              <div class="flex items-center gap-2">
+190:                <input type="text" class="input font-mono text-center" value={secret} readonly />
+2:11:11 PM [vite-plugin-svelte] src/lib/users/ui/TwoFactorAuth.svelte:195:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+193:
+194:           <div class="w-full pt-4">
+195:             <label class="label text-sm">Enter verification code</label>
+                                                                             ^
+196:             <input type="text" class="input text-center text-lg tracking-widest" bind:value={totpCode} placeholder="000000" maxlength="6" />
+197:           </div>
+✓ 9300 modules transformed.
+rendering chunks...
+vite v7.3.1 building client environment for production...
+transforming...
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/api/+page.svelte:113:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+111:                         <form class="flex flex-col gap-4">
+112:                             <div class="flex flex-col gap-1.5">
+113:                                 <label class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-gray-400">Endpoint URL</label>
+                                                                                                                                                         ^
+114:                                 <input class="w-full bg-slate-50 dark:bg-[#121118] border border-slate-200 dark:border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary/50 placeholder-slate-400 dark:placeholder-gray-600" placeholder="https://api.yourdomain.com/webhooks" type="url"/>
+115:                             </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/api/+page.svelte:117:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+115:                             </div>
+116:                             <div class="flex flex-col gap-1.5">
+117:                                 <label class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-gray-400">Events</label>
+                                                                                                                                                   ^
+118:                                 <div class="flex flex-col gap-2 max-h-40 overflow-y-auto pr-1 custom-scrollbar">
+119:                                     <label class="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-[#1f1d2b] cursor-pointer border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-colors">
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/domains/+page.svelte:47:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+45:                 <div class="flex flex-col md:flex-row gap-6 md:items-end justify-between">
+46:                     <div class="flex-1 max-w-md">
+47:                         <label class="block text-slate-500 dark:text-gray-400 text-sm font-medium mb-2">Custom Domain</label>
+                                                                                                                                 ^
+48:                         <div class="relative group">
+49:                             <input class="w-full bg-white dark:bg-[#101915] border border-slate-200 dark:border-[#2f453a] rounded-lg py-3 px-4 text-slate-900 dark:text-white font-medium focus:ring-1 focus:ring-primary focus:border-primary disabled:opacity-75 disabled:cursor-not-allowed transition-all" disabled type="text" value="app.mycompany.com"/>
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/domains/+page.svelte:129:153 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+127:
+128:         <div class="mt-6 flex justify-center">
+129:             <a class="text-xs text-slate-500 dark:text-gray-500 hover:text-slate-800 dark:hover:text-gray-300 transition-colors flex items-center gap-1" href="#">
+                                                                                                                                                                      ^
+130:                 <span class="material-symbols-outlined text-[14px]">help</span>
+131:                 Trouble connecting? Read our guide
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:29:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+27:         <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+28:           <div class="flex flex-col gap-2">
+29:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+30:               >Workspace Name</label
+31:             >
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:39:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+37:           </div>
+38:           <div class="flex flex-col gap-2">
+39:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+40:               >Workspace URL</label
+41:             >
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:56:5 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+54:         </div>
+55:         <div class="flex flex-col gap-2">
+56:           <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+               ^
+57:             >Custom Domain</label
+58:           >
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:89:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+87:         <div class="flex flex-col items-start gap-8 md:flex-row">
+88:           <div class="flex flex-col gap-4">
+89:             <label class="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                 ^
+90:               >Organization Logo</label
+91:             >
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:122:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+120:             <div class="grid grid-cols-2 gap-4">
+121:               <div class="flex flex-col gap-2">
+122:                 <label class="text-xs font-bold text-slate-500 uppercase">Primary Color</label>
+                                                                                                    ^
+123:                 <div
+124:                   class="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 p-2 dark:border-slate-700 dark:bg-slate-800"
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/general/+page.svelte:131:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+129:               </div>
+130:               <div class="flex flex-col gap-2">
+131:                 <label class="text-xs font-bold text-slate-500 uppercase">Accent Color</label>
+                                                                                                   ^
+132:                 <div
+133:                   class="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 p-2 dark:border-slate-700 dark:bg-slate-800"
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:86:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+84:                     <form class="space-y-5" onsubmit={(e) => e.preventDefault()}>
+85:                         <div class="space-y-2">
+86:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300 flex items-center gap-2">
+                                        ^
+87:                                 Identity Provider Entity ID
+88:                                 <span class="material-symbols-outlined text-xs text-slate-400" title="The unique identifier for your Identity Provider (e.g. Okta)">info</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:93:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+91:                         </div>
+92:                         <div class="space-y-2">
+93:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300 flex items-center gap-2">
+                                        ^
+94:                                 Single Sign-On URL (SSO)
+95:                                 <span class="material-symbols-outlined text-xs text-slate-400">info</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/(tenants)/settings/sso/+page.svelte:100:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+ 98:                         </div>
+ 99:                         <div class="space-y-2 pt-2">
+100:                             <label class="text-sm font-medium text-slate-700 dark:text-slate-300">X.509 Public Certificate</label>
+                                                                                                                                       ^
+101:                             <div class="border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center bg-slate-50/50 dark:bg-slate-950/50 hover:bg-slate-100 dark:hover:bg-slate-900/50 transition-colors cursor-pointer group">
+102:                                 <div class="bg-white dark:bg-slate-800 rounded-full p-3 mb-3 group-hover:bg-primary/10 dark:group-hover:bg-primary/20 transition-colors shadow-sm">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/+page.svelte:212:82 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+210:         <div class="p-4 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
+211:             <h3 class="font-bold text-sm">System Events</h3>
+212:             <a class="text-primary text-[10px] font-bold uppercase tracking-wide" href="#">View All</a>
+                                                                                               ^
+213:         </div>
+214:         <div class="p-4 space-y-4">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:159:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+157:                 <!-- Title Field -->
+158:                 <div class="space-y-2">
+159:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Announcement Title</label>
+                                                                                                                         ^
+160:                     <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder-gray-500 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm" placeholder="e.g. Scheduled Maintenance" type="text"/>
+161:                 </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:164:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+162:                 <!-- Display Type -->
+163:                 <div class="space-y-2">
+164:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Display Type</label>
+                                                                                                                   ^
+165:                     <div class="grid grid-cols-3 gap-3">
+166:                         <label class="cursor-pointer relative">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:191:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+189:                 <!-- Targeting -->
+190:                 <div class="space-y-2">
+191:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Target Audience</label>
+                                                                                                                      ^
+192:                     <div class="relative">
+193:                         <select class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm appearance-none cursor-pointer">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:206:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+204:                 <div class="grid grid-cols-2 gap-4">
+205:                     <div class="space-y-2">
+206:                         <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Start Date</label>
+                                                                                                                     ^
+207:                         <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white/70 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm [color-scheme:light] dark:[color-scheme:dark]" type="date"/>
+208:                     </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:210:24 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+208:                     </div>
+209:                     <div class="space-y-2">
+210:                         <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">End Date</label>
+                                                                                                                   ^
+211:                         <input class="w-full bg-slate-50 dark:bg-[#283932] border-none rounded-lg text-slate-900 dark:text-white/70 focus:ring-1 focus:ring-primary py-2.5 px-3 text-sm [color-scheme:light] dark:[color-scheme:dark]" type="date"/>
+212:                     </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/announcements/+page.svelte:216:20 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+214:                 <!-- Body / Rich Text -->
+215:                 <div class="space-y-2 flex-1 flex flex-col">
+216:                     <label class="text-sm font-medium text-slate-500 dark:text-[#9db9ad]">Message Body</label>
+                                                                                                                   ^
+217:                     <div class="w-full bg-slate-50 dark:bg-[#283932] rounded-lg overflow-hidden flex flex-col h-48 border border-transparent focus-within:ring-1 focus-within:ring-primary">
+218:                         <!-- Fake Toolbar -->
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:57:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+55:                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+56:                         <div>
+57:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Start Date & Time</label>
+                                                                                                                                          ^
+58:                             <div class="flex items-center bg-slate-50 dark:bg-[#2b2520] rounded-lg border border-slate-200 dark:border-[#393028] px-3 py-2">
+59:                                 <span class="material-symbols-outlined text-slate-400 dark:text-[#b9ab9d] mr-2">event</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:64:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+62:                         </div>
+63:                         <div>
+64:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Expected Duration</label>
+                                                                                                                                          ^
+65:                             <div class="flex items-center bg-slate-50 dark:bg-[#2b2520] rounded-lg border border-slate-200 dark:border-[#393028] px-3 py-2">
+66:                                 <span class="material-symbols-outlined text-slate-400 dark:text-[#b9ab9d] mr-2">timer</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:133:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+131:                     <div class="space-y-6">
+132:                         <div>
+133:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-2">Maintenance Message</label>
+                                                                                                                                             ^
+134:                             <div class="rounded-lg border border-slate-200 dark:border-[#393028] bg-slate-50 dark:bg-[#2b2520] overflow-hidden">
+135:                                 <div class="flex gap-4 p-2 border-b border-slate-200 dark:border-[#393028] bg-slate-100 dark:bg-[#393028]/30">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/monitoring/maintenance/+page.svelte:146:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+144:                         </div>
+145:                         <div>
+146:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#b9ab9d] mb-3">Target Scope</label>
+                                                                                                                                      ^
+147:                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+148:                                 <label class="flex items-center gap-3 p-3 rounded-lg border border-primary bg-primary/10 cursor-pointer">
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:18:110 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+16:     <div class="h-0.5 w-full bg-primary"></div>
+17:     </div>
+18:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary hover:bg-emerald-400" href="#">
+                                                                                                                          ^
+19:     <span class="material-symbols-outlined text-background-dark text-lg font-bold">check</span>
+20:     <span class="absolute -bottom-8 w-32 text-center text-xs font-semibold text-primary">Choose Method</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:28:118 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+26:     <div class="h-0.5 w-full bg-border-dark"></div>
+27:     </div>
+28:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary border-2 border-primary z-10" href="#">
+                                                                                                                                  ^
+29:     <span class="text-background-dark font-bold text-sm">2</span>
+30:     <span class="absolute -bottom-8 w-32 text-center text-xs font-bold text-white">Setup App</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:35:145 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+33:     <!-- Step 3: Upcoming -->
+34:     <li class="relative">
+35:     <a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-surface-dark border-2 border-border-dark hover:border-slate-500" href="#">
+                                                                                                                                                             ^
+36:     <span class="text-slate-500 font-medium text-sm">3</span>
+37:     <span class="absolute -bottom-8 w-32 text-center text-xs font-medium text-slate-500">Recovery Codes</span>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/profile/mfa/+page.svelte:84:11 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+82:     <label class="text-white font-bold text-lg" for="verification-code">Enter verification code</label>
+83:     <div class="flex gap-3 sm:gap-4 max-w-md">
+84:     <input autofocus class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+                        ^
+85:     <input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+86:     <input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-bold bg-surface-dark border border-border-dark rounded-lg text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder-slate-700" maxlength="1" placeholder="-" type="text"/>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:75:28 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+73:                         <div class="flex items-center gap-3">
+74:                             <span class="text-sm font-medium text-slate-900 dark:text-white">Enabled</span>
+75:                             <button aria-checked="true" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-dark bg-primary" role="switch">
+                                         ^
+76:                                 <span class="translate-x-5 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+77:                             </button>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:87:28 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+85:                         <!-- Release Stage -->
+86:                         <div>
+87:                             <label class="block text-sm font-medium text-slate-500 dark:text-[#9db9ad] mb-3 uppercase tracking-wider">Release Stage</label>
+                                                                                                                                                               ^
+88:                             <div class="bg-slate-100 dark:bg-surface-darker p-1 rounded-lg inline-flex w-full md:w-auto border border-slate-200 dark:border-surface-border">
+89:                                 <button class="flex-1 md:flex-none px-6 py-2 rounded-md text-sm font-medium text-slate-500 dark:text-[#9db9ad] hover:text-slate-900 dark:hover:text-white transition-colors">Alpha</button>
+2:11:38 PM [vite-plugin-svelte] src/routes/admin/settings/feature-flags/+page.svelte:97:32 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+ 95:                         <div>
+ 96:                             <div class="flex justify-between items-end mb-4">
+ 97:                                 <label class="block text-sm font-medium text-slate-500 dark:text-[#9db9ad] uppercase tracking-wider">Percentage Rollout</label>
+                                                                                                                                                                    ^
+ 98:                                 <span class="text-2xl font-bold text-primary font-mono">{aiRollout}%</span>
+ 99:                             </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:18:98 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+16:     <div class="hidden md:flex flex-1 justify-end gap-8">
+17:     <div class="flex items-center gap-6">
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+                                                                                                              ^
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:19:99 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+17:     <div class="flex items-center gap-6">
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+                                                                                                               ^
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+21:     </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:20:99 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+18:     <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Current Status</a>
+19:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">History</a>
+20:     <a class="text-gray-400 hover:text-white transition-colors text-sm font-medium leading-normal" href="#">Maintenance</a>
+                                                                                                               ^
+21:     </div>
+22:     <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary hover:bg-[#0fdc63] transition-colors text-[#111814] text-sm font-bold leading-normal tracking-[0.015em]">
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:397:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+395:                     </div>
+396:     <div class="flex items-center gap-6">
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+                                                                                     ^
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:398:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+396:     <div class="flex items-center gap-6">
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+                                                                                     ^
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+400:     </div>
+2:11:38 PM [vite-plugin-svelte] src/routes/status/+page.svelte:399:72 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+397:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Support</a>
+398:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Privacy</a>
+399:     <a class="text-gray-500 hover:text-white transition-colors text-sm" href="#">Terms</a>
+                                                                                     ^
+400:     </div>
+401:     </div>
+2:11:38 PM [vite-plugin-svelte] src/lib/components/navigation/AdminSidebar.svelte:85:100 '#' is not a valid href attribute
+https://svelte.dev/e/a11y_invalid_attribute
+83:         </button>
+84:         <div class="flex flex-col gap-1">
+85:             <a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 text-sm" href="#">
+                                                                                                                ^
+86:                 <CircleHelp class="size-5" />
+87:                 <span>Support</span>
+2:11:51 PM [vite-plugin-svelte] src/lib/users/ui/TwoFactorAuth.svelte:188:7 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+186:           {/if}
+187:           <div class="w-full">
+188:              <label class="label text-sm">Or enter code manually</label>
+                                                                             ^
+189:              <div class="flex items-center gap-2">
+190:                <input type="text" class="input font-mono text-center" value={secret} readonly />
+2:11:51 PM [vite-plugin-svelte] src/lib/users/ui/TwoFactorAuth.svelte:195:6 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+193:
+194:           <div class="w-full pt-4">
+195:             <label class="label text-sm">Enter verification code</label>
+                                                                             ^
+196:             <input type="text" class="input text-center text-lg tracking-widest" bind:value={totpCode} placeholder="000000" maxlength="6" />
+197:           </div>
+✓ 8816 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/client/_app/version.json                           0.03 kB │ gzip:   0.05 kB
+.svelte-kit/output/client/.vite/manifest.json                        24.54 kB │ gzip:   2.70 kB
+.svelte-kit/output/client/_app/immutable/assets/0.DLnWWsKR.css      195.53 kB │ gzip:  28.98 kB
+.svelte-kit/output/client/_app/immutable/chunks/OKIwxngW.js           0.04 kB │ gzip:   0.06 kB
+.svelte-kit/output/client/_app/immutable/entry/start.hgKSQuJl.js      0.12 kB │ gzip:   0.11 kB
+.svelte-kit/output/client/_app/immutable/nodes/14.C9hD83Av.js         0.14 kB │ gzip:   0.14 kB
+.svelte-kit/output/client/_app/immutable/nodes/32.RYU1rx9p.js         0.15 kB │ gzip:   0.13 kB
+.svelte-kit/output/client/_app/immutable/chunks/CmK0vmVh.js           0.19 kB │ gzip:   0.17 kB
+.svelte-kit/output/client/_app/immutable/chunks/CDrl1ckS.js           0.23 kB │ gzip:   0.16 kB
+.svelte-kit/output/client/_app/immutable/nodes/13.CZNU-F0L.js         0.26 kB │ gzip:   0.22 kB
+.svelte-kit/output/client/_app/immutable/nodes/21.hcYIKZK0.js         0.28 kB │ gzip:   0.24 kB
+.svelte-kit/output/client/_app/immutable/nodes/26.DQXUtKVq.js         0.29 kB │ gzip:   0.24 kB
+.svelte-kit/output/client/_app/immutable/nodes/5.CNeDu7ua.js          0.33 kB │ gzip:   0.25 kB
+.svelte-kit/output/client/_app/immutable/chunks/Y3FwlsBG.js           0.34 kB │ gzip:   0.19 kB
+.svelte-kit/output/client/_app/immutable/chunks/Dh341jnp.js           0.38 kB │ gzip:   0.28 kB
+.svelte-kit/output/client/_app/immutable/chunks/oAqFkh9M.js           0.40 kB │ gzip:   0.29 kB
+.svelte-kit/output/client/_app/immutable/chunks/DUTDvmMW.js           0.46 kB │ gzip:   0.30 kB
+.svelte-kit/output/client/_app/immutable/nodes/1.DIVRq5Qe.js          0.49 kB │ gzip:   0.31 kB
+.svelte-kit/output/client/_app/immutable/chunks/CRPxjq88.js           0.49 kB │ gzip:   0.34 kB
+.svelte-kit/output/client/_app/immutable/chunks/C1UjC1fE.js           0.50 kB │ gzip:   0.36 kB
+.svelte-kit/output/client/_app/immutable/chunks/DsXOFQru.js           0.51 kB │ gzip:   0.35 kB
+.svelte-kit/output/client/_app/immutable/chunks/CXkxWObF.js           0.51 kB │ gzip:   0.33 kB
+.svelte-kit/output/client/_app/immutable/chunks/B94gl8Dj.js           0.51 kB │ gzip:   0.36 kB
+.svelte-kit/output/client/_app/immutable/chunks/ghc-0KL7.js           0.62 kB │ gzip:   0.39 kB
+.svelte-kit/output/client/_app/immutable/chunks/CVtamt_P.js           0.63 kB │ gzip:   0.39 kB
+.svelte-kit/output/client/_app/immutable/chunks/0_qhx7Ro.js           0.63 kB │ gzip:   0.39 kB
+.svelte-kit/output/client/_app/immutable/chunks/BaJ5-s8C.js           0.72 kB │ gzip:   0.46 kB
+.svelte-kit/output/client/_app/immutable/chunks/NcpWCyqV.js           1.00 kB │ gzip:   0.49 kB
+.svelte-kit/output/client/_app/immutable/nodes/15.CYKUmhUu.js         1.02 kB │ gzip:   0.53 kB
+.svelte-kit/output/client/_app/immutable/chunks/DwfV7GAW.js           1.13 kB │ gzip:   0.54 kB
+.svelte-kit/output/client/_app/immutable/chunks/MtTHM5F8.js           1.50 kB │ gzip:   0.67 kB
+.svelte-kit/output/client/_app/immutable/chunks/BCuIUwfd.js           1.58 kB │ gzip:   0.84 kB
+.svelte-kit/output/client/_app/immutable/chunks/SfV7ozK_.js           1.64 kB │ gzip:   0.83 kB
+.svelte-kit/output/client/_app/immutable/chunks/Cz0ANtYJ.js           1.65 kB │ gzip:   0.91 kB
+.svelte-kit/output/client/_app/immutable/chunks/DFRTU6L_.js           2.03 kB │ gzip:   1.06 kB
+.svelte-kit/output/client/_app/immutable/nodes/30.DgpAp3rI.js         2.11 kB │ gzip:   1.11 kB
+.svelte-kit/output/client/_app/immutable/chunks/CNHy31FA.js           2.16 kB │ gzip:   0.99 kB
+.svelte-kit/output/client/_app/immutable/chunks/DzDKTq64.js           2.47 kB │ gzip:   1.18 kB
+.svelte-kit/output/client/_app/immutable/nodes/17.BqyzHVJp.js         2.74 kB │ gzip:   1.22 kB
+.svelte-kit/output/client/_app/immutable/chunks/BmI3EK7K.js           3.11 kB │ gzip:   1.21 kB
+.svelte-kit/output/client/_app/immutable/nodes/6.B73F7ttY.js          3.23 kB │ gzip:   1.47 kB
+.svelte-kit/output/client/_app/immutable/nodes/23.C_Wcihrw.js         3.38 kB │ gzip:   1.43 kB
+.svelte-kit/output/client/_app/immutable/nodes/29.6t_idguQ.js         3.92 kB │ gzip:   1.62 kB
+.svelte-kit/output/client/_app/immutable/nodes/2.BvfdctGM.js          4.15 kB │ gzip:   1.49 kB
+.svelte-kit/output/client/_app/immutable/chunks/D0OqkPdf.js           4.47 kB │ gzip:   1.99 kB
+.svelte-kit/output/client/_app/immutable/chunks/rbEw40mQ.js           4.55 kB │ gzip:   2.16 kB
+.svelte-kit/output/client/_app/immutable/nodes/3.BsF5WYHg.js          4.82 kB │ gzip:   1.21 kB
+.svelte-kit/output/client/_app/immutable/chunks/BDGHE1aI.js           4.89 kB │ gzip:   2.16 kB
+.svelte-kit/output/client/_app/immutable/chunks/BV78brcu.js           5.87 kB │ gzip:   2.83 kB
+.svelte-kit/output/client/_app/immutable/nodes/31.HGH_AGkY.js         5.91 kB │ gzip:   2.40 kB
+.svelte-kit/output/client/_app/immutable/nodes/12.DdDh6a7t.js         6.12 kB │ gzip:   1.59 kB
+.svelte-kit/output/client/_app/immutable/chunks/B5j9oL_Q.js           6.28 kB │ gzip:   2.88 kB
+.svelte-kit/output/client/_app/immutable/nodes/11.EglkzsZw.js         7.47 kB │ gzip:   2.19 kB
+.svelte-kit/output/client/_app/immutable/nodes/27.0WdWpe7t.js         7.48 kB │ gzip:   2.22 kB
+.svelte-kit/output/client/_app/immutable/nodes/24.BgPLTv_F.js         7.85 kB │ gzip:   2.46 kB
+.svelte-kit/output/client/_app/immutable/nodes/25.BjmpEUme.js         8.62 kB │ gzip:   2.51 kB
+.svelte-kit/output/client/_app/immutable/nodes/7.IJ6bXlXc.js          9.29 kB │ gzip:   2.02 kB
+.svelte-kit/output/client/_app/immutable/nodes/16.COBWlpgn.js         9.50 kB │ gzip:   2.41 kB
+.svelte-kit/output/client/_app/immutable/nodes/4.CHTh6xdB.js         10.06 kB │ gzip:   3.16 kB
+.svelte-kit/output/client/_app/immutable/nodes/9.xChJ9_F5.js         10.67 kB │ gzip:   2.06 kB
+.svelte-kit/output/client/_app/immutable/nodes/10.CGNYHnRE.js        10.71 kB │ gzip:   2.43 kB
+.svelte-kit/output/client/_app/immutable/nodes/20.B2qbmZPP.js        11.47 kB │ gzip:   2.67 kB
+.svelte-kit/output/client/_app/immutable/nodes/18.2OaegSUT.js        11.83 kB │ gzip:   2.22 kB
+.svelte-kit/output/client/_app/immutable/entry/app.DuGMGlAD.js       12.34 kB │ gzip:   4.24 kB
+.svelte-kit/output/client/_app/immutable/nodes/19.COPc19Pn.js        16.19 kB │ gzip:   2.76 kB
+.svelte-kit/output/client/_app/immutable/nodes/28.D5YH9SoB.js        16.61 kB │ gzip:   3.56 kB
+.svelte-kit/output/client/_app/immutable/nodes/22.cTjcow40.js        16.80 kB │ gzip:   3.21 kB
+.svelte-kit/output/client/_app/immutable/chunks/fNtTD6kB.js          23.27 kB │ gzip:   9.18 kB
+.svelte-kit/output/client/_app/immutable/nodes/33.D4yUWz8O.js        24.45 kB │ gzip:   2.52 kB
+.svelte-kit/output/client/_app/immutable/chunks/Dy9KfgDR.js          27.99 kB │ gzip:  11.09 kB
+.svelte-kit/output/client/_app/immutable/chunks/BgYEWx3v.js          29.30 kB │ gzip:  10.62 kB
+.svelte-kit/output/client/_app/immutable/chunks/DI9AdBMw.js          53.53 kB │ gzip:  18.88 kB
+.svelte-kit/output/client/_app/immutable/chunks/CsBY05Al.js          55.24 kB │ gzip:  17.48 kB
+.svelte-kit/output/client/_app/immutable/chunks/DgaM9VZJ.js          68.64 kB │ gzip:  19.32 kB
+.svelte-kit/output/client/_app/immutable/chunks/BLPVnJw4.js         154.08 kB │ gzip:  44.99 kB
+.svelte-kit/output/client/_app/immutable/nodes/0.BKDG9YVj.js        220.03 kB │ gzip:  72.75 kB
+.svelte-kit/output/client/_app/immutable/chunks/BFY1R0wF.js       1,736.35 kB │ gzip: 809.91 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 45.92s
+.svelte-kit/output/server/.vite/manifest.json                                                  25.59 kB
+.svelte-kit/output/server/_app/immutable/assets/_layout.CCxI3Q54.css                          195.38 kB
+.svelte-kit/output/server/entries/pages/admin/_layout.ts.js                                     0.06 kB
+.svelte-kit/output/server/entries/pages/(tenants)/dashboard/_page.ts.js                         0.06 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/billing/_page.ts.js                  0.06 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/general/_page.ts.js                  0.06 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/members/_page.ts.js                  0.06 kB
+.svelte-kit/output/server/entries/pages/admin/_page.ts.js                                       0.06 kB
+.svelte-kit/output/server/entries/pages/admin/billing/_page.ts.js                               0.06 kB
+.svelte-kit/output/server/entries/pages/admin/members/_page.ts.js                               0.06 kB
+.svelte-kit/output/server/entries/pages/admin/organizations/_page.ts.js                         0.06 kB
+.svelte-kit/output/server/entries/pages/admin/settings/_page.ts.js                              0.06 kB
+.svelte-kit/output/server/entries/pages/admin/users/_page.ts.js                                 0.06 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/_page.server.ts.js                   0.14 kB
+.svelte-kit/output/server/entries/endpoints/_...all_/_server.ts.js                              0.15 kB
+.svelte-kit/output/server/entries/pages/signin/_page.svelte.js                                  0.16 kB
+.svelte-kit/output/server/chunks/api.js                                                         0.16 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/profile/_page.svelte.js              0.16 kB
+.svelte-kit/output/server/entries/pages/admin/members/_page.svelte.js                           0.16 kB
+.svelte-kit/output/server/entries/pages/admin/settings/_page.svelte.js                          0.16 kB
+.svelte-kit/output/server/chunks/public.js                                                      0.22 kB
+.svelte-kit/output/server/entries/pages/_page.svelte.js                                         0.23 kB
+.svelte-kit/output/server/chunks/environment.js                                                 0.25 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/members/_page.svelte.js              0.25 kB
+.svelte-kit/output/server/chunks/equality.js                                                    0.33 kB
+.svelte-kit/output/server/entries/fallbacks/error.svelte.js                                     0.35 kB
+.svelte-kit/output/server/internal.js                                                           0.38 kB
+.svelte-kit/output/server/chunks/state.svelte.js                                                0.38 kB
+.svelte-kit/output/server/chunks/index4.js                                                      0.42 kB
+.svelte-kit/output/server/chunks/server.js                                                      0.50 kB
+.svelte-kit/output/server/chunks/escaping.js                                                    0.53 kB
+.svelte-kit/output/server/entries/pages/(auth)/device-authorization/_code_/_page.svelte.js      0.61 kB
+.svelte-kit/output/server/chunks/stores.js                                                      0.70 kB
+.svelte-kit/output/server/chunks/client.js                                                      0.79 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/roles/_page.svelte.js                1.15 kB
+.svelte-kit/output/server/chunks/utils2.js                                                      1.15 kB
+.svelte-kit/output/server/entries/pages/_invitationId_/_page.svelte.js                          1.18 kB
+.svelte-kit/output/server/chunks/utils3.js                                                      1.22 kB
+.svelte-kit/output/server/entries/pages/device/_page.svelte.js                                  1.28 kB
+.svelte-kit/output/server/entries/hooks.server.js                                               1.34 kB
+.svelte-kit/output/server/chunks/context.js                                                     1.36 kB
+.svelte-kit/output/server/entries/pages/_layout.server.ts.js                                    1.42 kB
+.svelte-kit/output/server/chunks/index2.js                                                      1.46 kB
+.svelte-kit/output/server/chunks/plus.js                                                        1.48 kB
+.svelte-kit/output/server/chunks/loader-circle.js                                               1.50 kB
+.svelte-kit/output/server/chunks/arrow-left.js                                                  1.54 kB
+.svelte-kit/output/server/entries/pages/reset-password/_page.svelte.js                          1.58 kB
+.svelte-kit/output/server/chunks/Icon.js                                                        1.83 kB
+.svelte-kit/output/server/chunks/trash-2.js                                                     1.86 kB
+.svelte-kit/output/server/chunks/routing.js                                                     2.21 kB
+.svelte-kit/output/server/chunks/utils.js                                                       2.59 kB
+.svelte-kit/output/server/entries/pages/admin/organizations/_page.svelte.js                     3.68 kB
+.svelte-kit/output/server/entries/pages/admin/users/_id_/_page.svelte.js                        3.83 kB
+.svelte-kit/output/server/chunks/shield-check.js                                                3.88 kB
+.svelte-kit/output/server/entries/pages/(tenants)/_layout.svelte.js                             4.16 kB
+.svelte-kit/output/server/chunks/bun-sqlite-dialect.js                                          4.31 kB
+.svelte-kit/output/server/chunks/node-sqlite-dialect.js                                         4.32 kB
+.svelte-kit/output/server/chunks/attributes.js                                                  4.42 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/_layout.svelte.js                    5.09 kB
+.svelte-kit/output/server/chunks/client.svelte2.js                                              5.23 kB
+.svelte-kit/output/server/chunks/exports.js                                                     5.59 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/general/_page.svelte.js              6.00 kB
+.svelte-kit/output/server/entries/pages/admin/settings/feature-flags/_page.svelte.js            7.22 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/domains/_page.svelte.js              7.43 kB
+.svelte-kit/output/server/chunks/client.svelte.js                                               7.91 kB
+.svelte-kit/output/server/entries/pages/admin/profile/mfa/_page.svelte.js                       8.43 kB
+.svelte-kit/output/server/entries/pages/admin/organizations/_id_/_page.svelte.js                9.11 kB
+.svelte-kit/output/server/entries/pages/(tenants)/dashboard/_page.svelte.js                     9.17 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/sso/_page.svelte.js                  9.24 kB
+.svelte-kit/output/server/chunks/index5.js                                                      9.26 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/billing/_page.svelte.js             10.09 kB
+.svelte-kit/output/server/entries/pages/(tenants)/settings/api/_page.svelte.js                 10.65 kB
+.svelte-kit/output/server/chunks/error-CzMAIrPb.js                                             11.15 kB
+.svelte-kit/output/server/entries/pages/admin/billing/_page.svelte.js                          11.29 kB
+.svelte-kit/output/server/entries/pages/admin/_page.svelte.js                                  11.66 kB
+.svelte-kit/output/server/chunks/toggle.js                                                     12.88 kB
+.svelte-kit/output/server/chunks/index6.js                                                     14.30 kB
+.svelte-kit/output/server/entries/pages/admin/announcements/_page.svelte.js                    16.08 kB
+.svelte-kit/output/server/entries/pages/admin/monitoring/maintenance/_page.svelte.js           16.77 kB
+.svelte-kit/output/server/entries/pages/admin/users/_page.svelte.js                            17.15 kB
+.svelte-kit/output/server/remote-entry.js                                                      19.02 kB
+.svelte-kit/output/server/entries/pages/admin/_layout.svelte.js                                19.98 kB
+.svelte-kit/output/server/entries/pages/status/_page.svelte.js                                 24.41 kB
+.svelte-kit/output/server/chunks/auth-client.js                                                26.41 kB
+.svelte-kit/output/server/chunks/auth.constants.js                                             30.32 kB
+.svelte-kit/output/server/chunks/internal.js                                                   31.18 kB
+.svelte-kit/output/server/chunks/shared.js                                                     39.69 kB
+.svelte-kit/output/server/chunks/utils4.js                                                     56.95 kB
+.svelte-kit/output/server/chunks/SignIn.js                                                     77.86 kB
+.svelte-kit/output/server/chunks/index.js                                                      88.35 kB
+.svelte-kit/output/server/index.js                                                            128.84 kB
+.svelte-kit/output/server/entries/pages/_layout.svelte.js                                     276.38 kB
+.svelte-kit/output/server/chunks/MembersAndInvitations.js                                     323.91 kB
+.svelte-kit/output/server/chunks/index3.js                                                    372.86 kB
+.svelte-kit/output/server/chunks/auth.js                                                    1,495.28 kB
+✓ built in 1m 26s
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-auto
+  Could not detect a supported production environment. See https://svelte.dev/docs/kit/adapters to learn how to configure your app to run on the platform of your choosing
+  ✔ done

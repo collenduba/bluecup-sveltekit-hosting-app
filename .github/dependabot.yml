@@ -1,0 +1,66 @@
+version: 2
+updates:
+  # Enable version updates for npm
+  - package-ecosystem: "npm"
+    # Look for `package.json` and `lock` files in the root directory
+    directory: "/"
+    # Check for updates daily
+    schedule:
+      interval: "daily"
+      time: "06:00"
+      timezone: "UTC"
+    # Limit the number of open PRs
+    open-pull-requests-limit: 10
+    # Group compatible updates together
+    groups:
+      # Group all patch updates together
+      patch-updates:
+        update-types:
+          - "patch"
+      # Group all minor updates together
+      minor-updates:
+        update-types:
+          - "minor"
+      # Group security updates together
+      security-updates:
+        update-types:
+          - "major"
+          - "minor"
+          - "patch"
+        patterns:
+          - "*"
+    # Ignore specific packages if needed
+    ignore:
+      # Ignore major version updates for critical packages
+      - dependency-name: "@sveltejs/kit"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "svelte"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "convex"
+        update-types: ["version-update:semver-major"]
+    # Add labels to PRs
+    labels:
+      - "dependencies"
+      - "automated"
+    # Assign reviewers
+    reviewers:
+      - "maintainers"
+    # Commit message prefix
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+
+  # Enable version updates for GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    labels:
+      - "ci/cd"
+      - "automated"
+    commit-message:
+      prefix: "ci(deps)"

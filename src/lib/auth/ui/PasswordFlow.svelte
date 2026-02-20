@@ -1,0 +1,267 @@
+<script lang="ts">
+	// Svelte
+	import { toast } from 'svelte-sonner';
+
+	// Primitives
+	import * as Password from '$lib/primitives/ui/password';
+
+	// API
+	import { useConvexClient } from 'convex-svelte';
+	import { api } from '$convex/_generated/api';
+	import { authClient } from '$lib/auth/api/auth-client';
+
+	// Validations
+	import { passwordChangeSchema, setPasswordSchema } from '$lib/validations';
+
+	// Constants
+	import { AUTH_CONSTANTS } from '$convex/auth.constants';
+
+	interface PasswordFlowProps {
+		email: string;
+		onSuccess: () => void;
+		onBack: () => void;
+		submitting: boolean;
+		onSubmittingChange: (submitting: boolean) => void;
+		onModeChange?: (mode: 'login' | 'register') => void;
+		onVerifyEmail?: () => void;
+		callbackURL?: string;
+	}
+
+	let {
+		email,
+		onSuccess,
+		onBack,
+		submitting,
+		onSubmittingChange,
+		onModeChange,
+		onVerifyEmail,
+		callbackURL = '/'
+	}: PasswordFlowProps = $props();
+
+	const client = useConvexClient();
+	let mode = $state<'login' | 'register'>('login');
+	let isRequestingReset = $state(false);
+
+	// Validate email format but don't auto-detect mode (to prevent enumeration)
+	$effect(() => {
+		const validateEmail = async () => {
+			try {
+				const data = await client.action(api.users.actions.checkEmailAvailabilityAndValidity, {
+					email
+				});
+				if (!data.valid) {
+					toast.error(data.reason || 'Please enter a valid email address.');
+					onBack();
+					return;
+				}
+			} catch (error) {
+				console.error('Email validation error:', error);
+			}
+		};
+		validateEmail();
+	});
+
+	/**
+	 * Handles form submission for login or register
+	 */
+	async function handleSubmit(event: Event): Promise<void> {
+		event.preventDefault();
+		onSubmittingChange(true);
+
+		const formData = new FormData(event.currentTarget as HTMLFormElement);
+		const password = formData.get('password') as string;
+
+		// Validate password before submitting
+		const passwordResult = setPasswordSchema.safeParse({ password });
+		if (!passwordResult.success) {
+			const errorMessage = passwordResult.error.issues[0]?.message || 'Invalid password';
+			toast.error(errorMessage);
+			onSubmittingChange(false);
+			return;
+		}
+
+		if (mode === 'login') {
+			await authClient.signIn.email(
+				{ email, password },
+				{
+					onSuccess,
+					onError: (ctx) => {
+						console.error('Sign in error:', ctx.error);
+						let errorMessage = 'Could not sign in. Please check your credentials.';
+
+						if (ctx.error.message) {
+							if (ctx.error.status === 403) {
+								errorMessage = 'Please verify your email address.';
+							} else if (
+								ctx.error.message.includes('Invalid password') ||
+								ctx.error.message.includes('not found')
+							) {
+								// Generic error message to prevent enumeration
+								errorMessage = 'Invalid email or password. Please try again.';
+							} else {
+								errorMessage = ctx.error.message;
+							}
+						}
+
+						toast.error(errorMessage);
+						onSubmittingChange(false);
+					}
+				}
+			);
+		} else {
+			const name = formData.get('name') as string;
+
+			await authClient.signUp.email(
+				{ email, password, name, callbackURL },
+				{
+					onSuccess: () => {
+						if (AUTH_CONSTANTS.sendEmails) {
+							onVerifyEmail?.();
+							toast.success('Verification email sent!');
+						}
+						onSubmittingChange(false);
+					},
+					onError: (ctx) => {
+						console.error('Sign up error:', ctx.error);
+						let errorMessage = 'Could not create account. Please try again.';
+
+						if (ctx.error.message) {
+							if (ctx.error.message.includes('already exists')) {
+								// Generic error message to prevent enumeration
+								errorMessage = 'An account with this email already exists.';
+							} else if (ctx.error.message.includes('password')) {
+								errorMessage = 'Password does not meet requirements.';
+							} else {
+								errorMessage = ctx.error.message;
+							}
+						}
+
+						toast.error(errorMessage);
+						onSubmittingChange(false);
+					}
+				}
+			);
+		}
+	}
+
+	/**
+	 * Toggles between login and register mode
+	 */
+	function toggleMode(): void {
+		mode = mode === 'login' ? 'register' : 'login';
+		onModeChange?.(mode);
+	}
+
+	/**
+	 * Handles forgot password functionality
+	 */
+	async function handleForgotPassword(): Promise<void> {
+		isRequestingReset = true;
+		try {
+			const { error } = await authClient.requestPasswordReset({
+				email,
+				redirectTo: `${window.location.origin}/reset-password`
+			});
+
+			if (error) {
+				throw new Error(error.message || 'Failed to send reset email');
+			}
+
+			toast.success('Password reset email sent!');
+		} catch (error) {
+			console.error('Password reset error:', error);
+			toast.error(
+				error instanceof Error ? error.message : 'Failed to send reset email. Please try again.'
+			);
+		} finally {
+			isRequestingReset = false;
+		}
+	}
+</script>
+
+<form onsubmit={handleSubmit} autocomplete="off" class="flex flex-col gap-8">
+	<!-- Inputs -->
+	<div class="flex flex-col gap-5">
+		<div class="flex flex-col">
+			<label class="label" for="email">Email</label>
+			<input
+				type="email"
+				value={email}
+				disabled
+				class="preset-filled-surface-200 input cursor-not-allowed opacity-60"
+			/>
+		</div>
+
+		{#if mode === 'register'}
+			<div class="flex flex-col">
+				<label class="label" for="name">Full Name</label>
+				<input
+					id="name"
+					name="name"
+					type="text"
+					class="preset-filled-surface-200 input"
+					placeholder="Enter your full name"
+					required
+					disabled={submitting}
+				/>
+			</div>
+		{/if}
+
+		<div class="flex flex-col">
+			<label class="label" for="password">Password</label>
+			<Password.Root minScore={mode === 'register' ? 3 : 0}>
+				<Password.Input
+					id="password"
+					name="password"
+					placeholder={mode === 'register' ? 'Create a password' : 'Enter your password'}
+					autocomplete={mode === 'register' ? 'new-password' : 'current-password'}
+					required
+					disabled={submitting}
+				>
+					<Password.ToggleVisibility />
+				</Password.Input>
+				{#if mode === 'register'}
+					<Password.Strength />
+				{/if}
+			</Password.Root>
+			{#if mode === 'login' && AUTH_CONSTANTS.sendEmails}
+				<div class="flex flex-row items-center justify-end pt-1">
+					<button
+						type="button"
+						class="mb-1 shrink-0 anchor text-xs"
+						onclick={handleForgotPassword}
+						disabled={submitting || isRequestingReset}
+					>
+						{isRequestingReset ? 'Sending...' : 'Forgot password?'}
+					</button>
+				</div>
+			{/if}
+		</div>
+	</div>
+
+	<!-- Actions -->
+	<div class="flex flex-col gap-2">
+		<button type="submit" class="btn w-full preset-filled" disabled={submitting}>
+			{#if submitting}
+				<div class="flex items-center gap-2">
+					<div
+						class="h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent"
+					></div>
+					{mode === 'register' ? 'Creating account...' : 'Signing in...'}
+				</div>
+			{:else}
+				{mode === 'register' ? 'Create Account' : 'Sign In'}
+			{/if}
+		</button>
+
+		<div class="flex flex-col gap-2 pt-2">
+			<button type="button" class="btn text-sm" onclick={toggleMode} disabled={submitting}>
+				{mode === 'login' ? "Don't have an account? Sign up" : 'Already have an account? Sign in'}
+			</button>
+
+			<button type="button" class="btn text-sm" onclick={onBack} disabled={submitting}>
+				Use a different email
+			</button>
+		</div>
+	</div>
+</form>

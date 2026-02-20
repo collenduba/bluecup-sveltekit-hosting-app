@@ -1,0 +1,8 @@
+{
+  "track_id": "admin_rbac_20260215",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-02-15T09:20:00Z",
+  "updated_at": "2026-02-15T09:20:00Z",
+  "description": "can we build an RBAC system for the admin area, there should be an ability to manually add, edit, duplicate or remove roles"
+}

@@ -1,0 +1,8 @@
+{
+  "track_id": "test_infra_20260218",
+  "type": "infrastructure",
+  "status": "new",
+  "created_at": "2026-02-18T20:31:00Z",
+  "updated_at": "2026-02-18T20:31:00Z",
+  "description": "Test infrastructure improvements - Fix failing tests, implement Convex client mocking, improve test coverage reporting, and enhance E2E test reliability"
+}

@@ -1,0 +1,379 @@
+/**
+ * Glassmorphism Design Tokens
+ * 
+ * Modern glassmorphism theme with translucent panels, blur effects,
+ * gradient accents, and depth through layering.
+ * 
+ * Inspired by macOS Big Sur+, Stripe design systems
+ */
+
+[data-theme='glassmorphism'] {
+	/* ===== BASE TYPOGRAPHY ===== */
+	--text-scaling: 1.067;
+	--base-font-color: var(--color-surface-950);
+	--base-font-color-dark: var(--color-surface-50);
+	--base-font-family: 'DM Sans', sans-serif;
+	--base-font-size: inherit;
+	--base-line-height: inherit;
+	--base-font-weight: normal;
+	--base-font-style: normal;
+	--base-letter-spacing: 0em;
+
+	/* ===== HEADING TYPOGRAPHY ===== */
+	--heading-font-color: inherit;
+	--heading-font-color-dark: inherit;
+	--heading-font-family: inherit;
+	--heading-font-weight: bold;
+	--heading-font-style: normal;
+	--heading-letter-spacing: inherit;
+
+	/* ===== ANCHOR STYLES ===== */
+	--anchor-font-color: var(--color-primary-500);
+	--anchor-font-color-dark: var(--color-primary-500);
+	--anchor-font-family: inherit;
+	--anchor-font-size: inherit;
+	--anchor-line-height: inherit;
+	--anchor-font-weight: inherit;
+	--anchor-font-style: inherit;
+	--anchor-text-decoration: none;
+	--anchor-text-decoration-hover: underline;
+	--anchor-text-decoration-active: none;
+	--anchor-text-decoration-focus: none;
+
+	/* ===== SPACING & RADIUS ===== */
+	--spacing: 0.25rem;
+	--radius-base: 0.75rem; /* Slightly larger for modern feel */
+	--radius-container: 1rem; /* Increased for glassmorphism */
+	--default-border-width: 1px;
+	--default-divide-width: 1px;
+	--default-ring-width: 2px; /* More visible focus rings */
+
+	/* ===== BACKDROP BLUR TOKENS ===== */
+	/* Used for glassmorphism translucent effects */
+	--blur-xs: 4px;
+	--blur-sm: 8px;
+	--blur-md: 12px;
+	--blur-lg: 16px;
+	--blur-xl: 24px;
+	--blur-2xl: 40px;
+	--blur-3xl: 64px;
+
+	/* ===== GLASSMORPHISM BACKGROUNDS ===== */
+	/* 
+	 * Light mode - translucent white with blur
+	 * Note: Opacity increased by ~25% from initial design to improve text readability
+	 * and meet WCAG AA contrast requirements. Tested with Lighthouse accessibility audit.
+	 */
+	--glass-surface-xs: rgba(255, 255, 255, 0.80);  /* Initial: 0.65 */
+	--glass-surface-sm: rgba(255, 255, 255, 0.85);  /* Initial: 0.70 */
+	--glass-surface-md: rgba(255, 255, 255, 0.90);  /* Initial: 0.75 */
+	--glass-surface-lg: rgba(255, 255, 255, 0.93);  /* Initial: 0.80 */
+	--glass-surface-xl: rgba(255, 255, 255, 0.95);  /* Initial: 0.85 */
+
+	/* 
+	 * Dark mode - translucent dark with blur
+	 * Note: Opacity increased by ~25% from initial design to improve text readability
+	 * and meet WCAG AA contrast requirements. Tested with Lighthouse accessibility audit.
+	 */
+	--glass-surface-xs-dark: rgba(16, 22, 34, 0.80);  /* Initial: 0.65 */
+	--glass-surface-sm-dark: rgba(16, 22, 34, 0.85);  /* Initial: 0.70 */
+	--glass-surface-md-dark: rgba(16, 22, 34, 0.90);  /* Initial: 0.75 */
+	--glass-surface-lg-dark: rgba(16, 22, 34, 0.93);  /* Initial: 0.80 */
+	--glass-surface-xl-dark: rgba(16, 22, 34, 0.95);  /* Initial: 0.85 */
+
+	/* ===== GRADIENT PRESETS ===== */
+	/* Primary gradient - Blue to Violet */
+	--gradient-primary-start: oklch(57.32% 0.21 258.29deg); /* primary-500 */
+	--gradient-primary-end: oklch(46.06% 0.17 257.78deg); /* primary-700 */
+	--gradient-primary-accent: oklch(69.52% 0.15 254.28deg); /* primary-200 */
+
+	/* Secondary gradient - Purple to Pink */
+	--gradient-secondary-start: oklch(55.48% 0.2 302.75deg); /* secondary-400 */
+	--gradient-secondary-end: oklch(45.39% 0.21 299.6deg); /* secondary-600 */
+	--gradient-secondary-accent: oklch(78.51% 0.09 303.57deg); /* secondary-100 */
+
+	/* Accent gradient - Cyan to Blue */
+	--gradient-accent-start: oklch(80% 0.15 200deg);
+	--gradient-accent-end: oklch(60% 0.2 240deg);
+	--gradient-accent-accent: oklch(90% 0.1 220deg);
+
+	/* Warm gradient - Orange to Red */
+	--gradient-warm-start: oklch(70% 0.2 40deg);
+	--gradient-warm-end: oklch(55% 0.25 20deg);
+	--gradient-warm-accent: oklch(85% 0.15 30deg);
+
+	/* Cool gradient - Green to Teal */
+	--gradient-cool-start: oklch(75% 0.15 160deg);
+	--gradient-cool-end: oklch(60% 0.2 180deg);
+	--gradient-cool-accent: oklch(90% 0.1 170deg);
+
+	/* ===== SHADOW TOKENS FOR DEPTH ===== */
+	/* Layered shadows for glassmorphism depth */
+	--shadow-glass-xs:
+		0 1px 2px 0 rgba(0, 0, 0, 0.05),
+		0 1px 3px 0 rgba(0, 0, 0, 0.1);
+	--shadow-glass-sm:
+		0 2px 4px 0 rgba(0, 0, 0, 0.06),
+		0 4px 8px 0 rgba(0, 0, 0, 0.1),
+		0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+	--shadow-glass-md:
+		0 4px 8px 0 rgba(0, 0, 0, 0.08),
+		0 8px 16px 0 rgba(0, 0, 0, 0.12),
+		0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+	--shadow-glass-lg:
+		0 8px 16px 0 rgba(0, 0, 0, 0.1),
+		0 16px 32px 0 rgba(0, 0, 0, 0.15),
+		0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+	--shadow-glass-xl:
+		0 16px 32px 0 rgba(0, 0, 0, 0.12),
+		0 32px 64px 0 rgba(0, 0, 0, 0.18),
+		0 0 0 1px rgba(255, 255, 255, 0.3) inset;
+	--shadow-glass-2xl:
+		0 24px 48px 0 rgba(0, 0, 0, 0.15),
+		0 48px 96px 0 rgba(0, 0, 0, 0.2),
+		0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+
+	/* Colored shadows for gradient elements */
+	--shadow-glass-primary:
+		0 4px 8px 0 rgba(19, 91, 236, 0.2),
+		0 8px 16px 0 rgba(19, 91, 236, 0.3),
+		0 0 0 1px rgba(19, 91, 236, 0.1) inset;
+	--shadow-glass-secondary:
+		0 4px 8px 0 rgba(168, 85, 247, 0.2),
+		0 8px 16px 0 rgba(168, 85, 247, 0.3),
+		0 0 0 1px rgba(168, 85, 247, 0.1) inset;
+	--shadow-glass-accent:
+		0 4px 8px 0 rgba(59, 130, 246, 0.2),
+		0 8px 16px 0 rgba(59, 130, 246, 0.3),
+		0 0 0 1px rgba(59, 130, 246, 0.1) inset;
+
+	/* ===== BORDER COLORS WITH TRANSPARENCY ===== */
+	--glass-border-light: rgba(255, 255, 255, 0.5);
+	--glass-border-dark: rgba(255, 255, 255, 0.3);
+	--glass-border-subtle: rgba(0, 0, 0, 0.08);
+	--glass-border-strong: rgba(0, 0, 0, 0.15);
+
+	/* ===== FOCUS INDICATORS (Enhanced for Accessibility) ===== */
+	--focus-ring-color: oklch(57.32% 0.21 258.29deg); /* primary-500 */
+	--focus-ring-offset: 2px;
+	--focus-ring-width: 3px;
+	--focus-ring-shadow:
+		0 0 0 var(--focus-ring-offset) var(--color-background),
+		0 0 0 calc(var(--focus-ring-offset) + var(--focus-ring-width)) var(--focus-ring-color);
+
+	/* ===== COLOR PALETTE (Extending existing) ===== */
+	/* Base colors from auth theme, adding glassmorphism-specific variants */
+	--color-background: #f6f6f8;
+	--color-background-dark: #0a0e1a;
+	--color-surface-light: rgba(255, 255, 255, 0.9);
+	--color-surface-dark: rgba(16, 22, 34, 0.9);
+
+	/* Primary - Stitch Blue with transparency variants */
+	--color-primary-transparent-xs: rgba(19, 91, 236, 0.05);
+	--color-primary-transparent-sm: rgba(19, 91, 236, 0.1);
+	--color-primary-transparent-md: rgba(19, 91, 236, 0.2);
+	--color-primary-transparent-lg: rgba(19, 91, 236, 0.3);
+	--color-primary-transparent-xl: rgba(19, 91, 236, 0.4);
+
+	/* ===== ACCESSIBILITY: HIGH CONTRAST VARIANTS ===== */
+	/* WCAG AA/AAA compliant contrast ratios */
+	--contrast-text-primary: #1a1a1a; /* 16:1 on white */
+	--contrast-text-secondary: #4a4a4a; /* 7:1 on white */
+	--contrast-text-tertiary: #6a6a6a; /* 4.5:1 on white */
+	--contrast-text-inverse: #ffffff; /* 21:1 on black */
+
+	/* ===== ACCESSIBILITY: REDUCED MOTION ===== */
+	/* Will be used in media query */
+	--transition-duration: 200ms;
+	--transition-timing: ease-in-out;
+}
+
+/* ===== REDUCED MOTION SUPPORT ===== */
+@media (prefers-reduced-motion: reduce) {
+	[data-theme='glassmorphism'] {
+		--transition-duration: 0ms;
+	}
+
+	[data-theme='glassmorphism'] * {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* ===== GLASSMORPHISM UTILITY CLASSES ===== */
+@layer components {
+	/* Glass surfaces with backdrop blur */
+	.glass-surface-xs {
+		background-color: var(--glass-surface-xs);
+		backdrop-filter: blur(var(--blur-xs));
+		-webkit-backdrop-filter: blur(var(--blur-xs));
+		border: 1px solid var(--glass-border-light);
+	}
+
+	.glass-surface-sm {
+		background-color: var(--glass-surface-sm);
+		backdrop-filter: blur(var(--blur-sm));
+		-webkit-backdrop-filter: blur(var(--blur-sm));
+		border: 1px solid var(--glass-border-light);
+	}
+
+	.glass-surface-md {
+		background-color: var(--glass-surface-md);
+		backdrop-filter: blur(var(--blur-md));
+		-webkit-backdrop-filter: blur(var(--blur-md));
+		border: 1px solid var(--glass-border-light);
+		box-shadow: var(--shadow-glass-sm);
+	}
+
+	.glass-surface-lg {
+		background-color: var(--glass-surface-lg);
+		backdrop-filter: blur(var(--blur-lg));
+		-webkit-backdrop-filter: blur(var(--blur-lg));
+		border: 1px solid var(--glass-border-light);
+		box-shadow: var(--shadow-glass-md);
+	}
+
+	.glass-surface-xl {
+		background-color: var(--glass-surface-xl);
+		backdrop-filter: blur(var(--blur-xl));
+		-webkit-backdrop-filter: blur(var(--blur-xl));
+		border: 1px solid var(--glass-border-light);
+		box-shadow: var(--shadow-glass-lg);
+	}
+
+	/* Dark mode variants */
+	.dark .glass-surface-xs {
+		background-color: var(--glass-surface-xs-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	.dark .glass-surface-sm {
+		background-color: var(--glass-surface-sm-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	.dark .glass-surface-md {
+		background-color: var(--glass-surface-md-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	.dark .glass-surface-lg {
+		background-color: var(--glass-surface-lg-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	.dark .glass-surface-xl {
+		background-color: var(--glass-surface-xl-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	/* Gradient backgrounds */
+	.gradient-primary {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-primary-start) 0%,
+			var(--gradient-primary-end) 100%
+		);
+	}
+
+	.gradient-secondary {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-secondary-start) 0%,
+			var(--gradient-secondary-end) 100%
+		);
+	}
+
+	.gradient-accent {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-accent-start) 0%,
+			var(--gradient-accent-end) 100%
+		);
+	}
+
+	.gradient-warm {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-warm-start) 0%,
+			var(--gradient-warm-end) 100%
+		);
+	}
+
+	.gradient-cool {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-cool-start) 0%,
+			var(--gradient-cool-end) 100%
+		);
+	}
+
+	/* Glassmorphism card base */
+	.glass-card {
+		background-color: var(--glass-surface-md);
+		backdrop-filter: blur(var(--blur-md));
+		-webkit-backdrop-filter: blur(var(--blur-md));
+		border-radius: var(--radius-container);
+		border: 1px solid var(--glass-border-light);
+		box-shadow: var(--shadow-glass-md);
+		transition: all var(--transition-duration) var(--transition-timing);
+	}
+
+	.glass-card:hover {
+		background-color: var(--glass-surface-lg);
+		box-shadow: var(--shadow-glass-lg);
+	}
+
+	.dark .glass-card {
+		background-color: var(--glass-surface-md-dark);
+		border-color: var(--glass-border-dark);
+	}
+
+	.dark .glass-card:hover {
+		background-color: var(--glass-surface-lg-dark);
+	}
+
+	/* Enhanced focus indicators for accessibility */
+	.focus-visible-enhanced:focus-visible {
+		outline: none;
+		box-shadow: var(--focus-ring-shadow);
+		border-radius: var(--radius-base);
+	}
+
+	/* Gradient text */
+	.gradient-text {
+		background: linear-gradient(
+			135deg,
+			var(--gradient-primary-start) 0%,
+			var(--gradient-primary-end) 100%
+		);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+	}
+
+	/* Glassmorphism border glow */
+	.glass-glow {
+		position: relative;
+	}
+
+	.glass-glow::before {
+		content: '';
+		position: absolute;
+		inset: -1px;
+		border-radius: inherit;
+		padding: 1px;
+		background: linear-gradient(
+			135deg,
+			rgba(255, 255, 255, 0.8) 0%,
+			rgba(255, 255, 255, 0.2) 100%
+		);
+		-webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+		mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+		-webkit-mask-composite: xor;
+		mask-composite: exclude;
+		pointer-events: none;
+	}
+}

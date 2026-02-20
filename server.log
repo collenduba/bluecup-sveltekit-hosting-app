@@ -1,0 +1,388 @@
+
+> bluecup-sveltekit@0.0.1 dev
+> vite dev --host
+
+
+  VITE v7.3.1  ready in 1452 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.0.107:5173/
+  ➜  Network: http://100.70.80.98:5173/
+  ➜  press h + enter to show help
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+Error: useAuth must be used within a component that has createSvelteAuthClient called in its parent tree
+    at useAuth (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@mmailaender/convex-better-auth-svelte/dist/svelte/client.svelte.js:388:9)
+    at /home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:53:22
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at SignIn (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/lib/auth/ui/SignIn.svelte:32:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:14:37)
+    at Renderer.child (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:192:18)
+    at Renderer.component (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/svelte/src/internal/server/renderer.js:217:22)
+    at _page (/home/collenduba/Documents/projects/development/bluecup-sveltekit/src/routes/signin/+page.svelte:12:13)
+    at eval (/home/collenduba/Documents/projects/development/bluecup-sveltekit/.svelte-kit/generated/root.svelte:127:19)
+7:05:17 PM [vite] (client) hmr update /src/routes/+layout.svelte, /src/routes/layout.css
+7:05:17 PM [vite] (ssr) page reload src/routes/+layout.svelte
+AbortError: This operation was aborted
+    at node:internal/deps/undici/undici:14902:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async render_endpoint (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/runtime/server/endpoint.js:47:20)
+    at async resolve (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/runtime/server/respond.js:586:17)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async resolveWithSentry (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sentry/sveltekit/build/esm/server-common/handle.js:126:19)
+    at async instrumentHandle (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sentry/sveltekit/build/esm/server-common/handle.js:141:9)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+WebSocket closed with code 1006
+Attempting reconnect in 1061ms
+WebSocket reconnected at t=1266.2s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 1344ms
+WebSocket reconnected at t=1899.3s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 1007ms
+WebSocket reconnected at t=1999.2s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 1324ms
+WebSocket reconnected at t=2061.6s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 928ms
+WebSocket reconnected at t=2064.6s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 1270ms
+WebSocket reconnected at t=2081.1s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 1263ms
+WebSocket reconnected at t=2155.4s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 948ms
+WebSocket reconnected at t=2239s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 589ms
+WebSocket reconnected at t=2420.1s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 519ms
+WebSocket reconnected at t=3282.3s after disconnect due to closed with code 1006
+WebSocket closed with code 1006
+Attempting reconnect in 594ms
+WebSocket reconnected at t=3320.6s after disconnect due to closed with code 1006
+WebSocket error message: Received network error or non-101 status code.
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:14902:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async render_endpoint (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/runtime/server/endpoint.js:47:20)
+    at async resolve (/home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/runtime/server/respond.js:586:17)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+    at async resolveWithSentry (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sentry/sveltekit/build/esm/server-common/handle.js:126:19)
+    at async instrumentHandle (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sentry/sveltekit/build/esm/server-common/handle.js:141:9)
+    at async fn (file:///home/collenduba/Documents/projects/development/bluecup-sveltekit/node_modules/@sveltejs/kit/src/exports/hooks/sequence.js:102:13)
+WebSocket closed with code 1006
+Attempting reconnect in 1189ms
+WebSocket reconnected at t=5992.9s after disconnect due to closed with code 1006
+Attempting reconnect in 121ms
+Attempting reconnect in 93ms
+WebSocket reconnected at t=6024.8s after disconnect due to InactiveServer
+Attempting reconnect in 92ms
+WebSocket reconnected at t=6024.8s after disconnect due to InactiveServer
+Attempting reconnect in 123ms
+WebSocket reconnected at t=6025.7s after disconnect due to InactiveServer
+Attempting reconnect in 85ms
+Attempting reconnect in 78ms
+WebSocket reconnected at t=6025.9s after disconnect due to InactiveServer
+Attempting reconnect in 69ms
+Attempting reconnect in 111ms
+WebSocket reconnected at t=6026.7s after disconnect due to InactiveServer
+WebSocket reconnected at t=6026.7s after disconnect due to InactiveServer
+Attempting reconnect in 56ms
+WebSocket reconnected at t=6027.5s after disconnect due to InactiveServer
+WebSocket reconnected at t=6027.5s after disconnect due to InactiveServer
+Attempting reconnect in 149ms
+WebSocket reconnected at t=6028s after disconnect due to InactiveServer
+Attempting reconnect in 139ms
+WebSocket reconnected at t=6028.6s after disconnect due to InactiveServer
+WebSocket reconnected at t=6029.2s after disconnect due to InactiveServer
+Attempting reconnect in 74ms
+Attempting reconnect in 97ms
+WebSocket reconnected at t=6030.1s after disconnect due to InactiveServer
+Attempting reconnect in 132ms
+WebSocket reconnected at t=6030.3s after disconnect due to InactiveServer
+Attempting reconnect in 145ms
+WebSocket reconnected at t=6030.9s after disconnect due to InactiveServer
+Attempting reconnect in 65ms
+WebSocket reconnected at t=6031.6s after disconnect due to InactiveServer
+Attempting reconnect in 138ms
+WebSocket reconnected at t=6032.1s after disconnect due to InactiveServer
+Attempting reconnect in 97ms
+WebSocket reconnected at t=6033s after disconnect due to InactiveServer
+WebSocket reconnected at t=6033.7s after disconnect due to InactiveServer
+Attempting reconnect in 69ms
+WebSocket reconnected at t=6034.6s after disconnect due to InactiveServer
+Attempting reconnect in 69ms
+WebSocket reconnected at t=6035.5s after disconnect due to InactiveServer
+Attempting reconnect in 51ms
+Attempting reconnect in 78ms
+WebSocket reconnected at t=6036.5s after disconnect due to InactiveServer
+WebSocket reconnected at t=6036.9s after disconnect due to InactiveServer
+Attempting reconnect in 107ms
+Attempting reconnect in 95ms
+WebSocket reconnected at t=6037.9s after disconnect due to InactiveServer
+WebSocket error message: Received network error or non-101 status code.
+Attempting reconnect in 65ms
+WebSocket reconnected at t=6038.3s after disconnect due to InactiveServer
+WebSocket reconnected at t=6038.9s after disconnect due to InactiveServer
+                                                                        
