@@ -83,7 +83,7 @@
 		"path-to-regexp": "^8.3.0",
 		"qrcode": "^1.5.4",
 		"runed": "^0.37.1",
-		"stripe": "^20.3.1",
+		"stripe": "^22.1.1",
 		"svelte-easy-crop": "^5.0.0",
 		"svelte-toolbelt": "^0.10.6",
 		"ua-parser-js": "^2.0.9",
